@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: azure;
+    }
+    .navbar {
+        background: linear-gradient(to right,rgb(28, 102, 159),rgb(66, 68, 166),rgb(32, 139, 171));
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .hero{
+        background: linear-gradient(to right,rgb(104, 165, 87),rgb(60, 171, 162),rgb(148, 47, 97));
+        text-align: center;
+        padding: 70px;
+    }
+    h1{
+        font-size:30px;
+        font-weight: bold;
+        margin-top: 5px;
+        margin-bottom: 10px;
+        color: brown;
+    }
+    h2{
+        color: rgb(79, 16, 130);
+        font-weight: bold;
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+    p{
+        text-align: center;
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+    .img-container{
+        display: grid;
+        grid-template-columns: repeat(4, 3fr);
+        gap: 30px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    h3{
+        font-weight: bold;
+        font-size: 20px;
+        margin-bottom: 20px;
+        color: rgb(138, 110, 18);
+    }
+    .hero img{
+        width: 70%;
+    }
+    .hero img:hover{
+        transform: translateY(-5px);
+        border-radius: 10px;
+        box-shadow: 0 3px 15px rgb(24, 23, 20);
+    }
+    footer{
+        background: linear-gradient(to right,rgb(132, 97, 122),rgb(44, 119, 51),rgb(144, 179, 18));
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;   
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h3{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(18, 17, 18);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Granth Book Store since 1999</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Welcome My Book Store</h1>
+
+        <h2>Our Story</h2>
+        <p>Granth is a story of passion. Of a passion for books and to create a comfortable and cosy space where a book-lover can spend hours browsing and selecting what he or she likes, in an atmosphere of complete serenity. The bookstore is your getaway from the rushed stress of the everyday world, where you can come to unwind and choose books that will excite you.Granth is the brainchild of a select few who are doyens of the book trade, founders of shree Book centre, Mumbai, who understand books and reading. They have, from this love and passion, created that perfect experience of a contemporary bookstore.</p>
+        <img src="https://www.granth.com/assets/img/gallery/taj-santacruz/granth-taj-santacruz-1.jpg" alt="Store">
+
+        <h2>Our Collection</h2>
+        <section class="img-container">
+        <h3>New Releases</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Not%20Quite%20Dead%20Yet.jpg" alt="New Releases">
+
+        <h3>Best Seller</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Psychology%20of%20Wealth.jpg" alt="Best Seller">
+
+        <h3>Granth Recommends</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Big%20Mind.jpg" alt="Granth Recommends">
+
+        <h3>Children's books</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Book%20of%20Time.jpg" alt="Children's books">
+
+        <h3>Gifting</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Treasure%20Chest%20Ancient%20Rome.jpg" alt="Gifting">
+
+        <h3>Coffee Table books</h3>
+        <img src="https://granth.com/assets/img/book-aug-2025/Jeweled%20Splendors%20of%20the%20Art%20Deco%20Era.jpg" alt="Coffee Table books">
+    </section>
+
+        <h2>Granth—Changing the Definition of Bookstore</h2>
+        <p>Millions of ideas, billions of emotions a wonderful collection of books. I feel that whenever I want to know, understand, experience, explore or just need an insight, there is a book with an exact perspective which fills in my inquisitiveness. Books are written wisdom waiting for me to read.One pleasant evening while strolling down the streets of Juhu, Mumbai, I came across an unusual book store which sits atop a shop. Welcome to GRANTH – a place which is instrumental in satiating and enriching your reading. Whether you are a bibliophile or a beginner, you are at the right place. With a cozy décor and a fabulous in-store café, the crisp and befitting interiors of white with black, a bird caged coffee bar, soothing music playing in the background add to the welcoming and holding ambience. These are enough to make sure that you visit the place again and again.- By Vandana Pathak</p>
+        <img src="https://static.wixstatic.com/media/0aedf9_52b008e837234881b268244e99ab4df2~mv2.jpg/v1/fill/w_925,h_616,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0aedf9_52b008e837234881b268244e99ab4df2~mv2.jpg" alt="store">
+    </section>
+        <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Store Information</h3>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact details</h3>
+                <ul>
+                   <li>Email : info@granth.com</li>
+                   <li>Phone no : +91 9372941412 </li>
+                   <li>Address : Taj Santacruz, Mumbai</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Social media links</h3>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+            <p>Copyright © 2022 Granth | All Rights Reserved | Designed & Developed By Digital-art.</p>
+        </div>
+     </footer>
+</body>
+</html>

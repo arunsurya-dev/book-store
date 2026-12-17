@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product page</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background: linear-gradient(to right,rgb(104, 165, 87),rgb(60, 171, 162),rgb(148, 47, 97));
+    }
+    .navbar {
+        background: linear-gradient(to right,rgb(28, 102, 159),rgb(66, 68, 166),rgb(32, 139, 171));
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .product-section{
+        padding: 50px 30px;
+        text-align: center;
+    }
+    h1{
+        color: blue;
+        font-size: 30px;
+        font-weight: bold;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    p{
+        color: rgb(88, 4, 8);
+        font-size: 15px;
+        margin-top: 10px;
+        margin-bottom: 25px;
+    }
+    .product-section h2{
+        font-size: 20px;
+        font-weight: bold;
+        color: black;
+        margin-bottom: 30px;
+    }
+    .product-container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    .product-card{
+        background: linear-gradient(to right,rgb(168, 143, 16),rgb(11, 156, 154),rgb(71, 93, 135));
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(180, 1, 1, 0.5);
+        transition: 0.5s;
+    }
+    .product-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px orange;
+    }
+    .product-card img{
+        width: 50%;
+    }
+    button{
+        border-radius: 10px;
+        padding: 20px;
+        font-size: 15px;
+        margin-top: 20px;
+        background:linear-gradient(90deg,rgb(151, 99, 8),rgb(216, 209, 202));
+        cursor: pointer;
+    }
+     footer{
+        background: linear-gradient(to right,rgb(132, 97, 122),rgb(44, 119, 51),rgb(144, 179, 18));
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;   
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h3{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(18, 17, 18);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Granth Book Store since 1999</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <section class="product-section">
+        <h1>Welcome to Granth Book Store.</h1>
+        <p>Our flagship store at Juhu Tara Road is a bibliophile's paradise, offering a diverse array of titles just around the corner from the scenic beauty of the ocean. Designed to inspire and delight readers of all ages, our 2-storey store is a sanctuary of silence where the only sound is the rustle of pages turning. It's an oasis where you can lose yourself, only to be found amidst the pages of a good book, a place where you can run out of time but never out of books.From timeless classics to contemporary bestsellers, our shelves are stocked with a curated selection of books spanning a wide range of genres. With an entire floor dedicated to the children section, we strive to entice this generation of Kindle readers back to the printed word.The store stands out as one of the rare establishments in Mumbai that dedicates shelf space to collectible books. In addition to our extensive collection, we offer coffee table books and select rare editions, catering to the discerning tastes of our valued customers.!</p>
+        <div class="product-container">
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Postures%20Body%20Language%20in%20Art.jpg" alt-"Book">
+        <h2>Dirty Pictures</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.2000</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Careless%20People.jpg" alt-"Book">
+        <h2>Careless People</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.1000</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Journey%20A%20Journal%20of%20Discovery.jpg" alt-"Book">
+        <h2>Journey: A Journal of Discovery</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.1500</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Hunger%20Games.jpg" alt-"Book">
+        <h2>Hunger Games, Volume 05: Sunrise on the Reaping</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.3000</h3>
+        <button>Buy Now</button>
+        </div>
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Crystal%20Creations.jpg" alt-"Book">
+        <h2>Crystal Creations: Tower Bridge</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.3500</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/Treasure%20Chest%20Ancient%20Rome.jpg" alt-"Book">
+        <h2>Treasure Chest: Ancient Rome</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.2800</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/The%20Annotated%20Godfather.jpg" alt-"Book">
+        <h2>The Annotated Godfather</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.3000</h3>
+        <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+        <img src="https://granth.com/assets/img/book-aug-2025/50%20Greatest%20Scientists.jpg" alt-"Book">
+        <h2>50 Greatest Scientists</h2>
+        <p>Non Fiction.</p>
+        <h3>Rs.4000</h3>
+        <button>Buy Now</button>
+        </div>
+        </div>
+    </section>
+
+     <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Store Information</h3>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact details</h3>
+                <ul>
+                   <li>Email : info@granth.com</li>
+                   <li>Phone no : +91 9372941412 </li>
+                   <li>Address : Taj Santacruz, Mumbai</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Social media links</h3>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2022 Granth | All Rights Reserved | Designed & Developed By Digital-art.</p>
+            </div>
+     </footer>
+</body>
+</html>

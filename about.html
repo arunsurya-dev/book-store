@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about page</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background: linear-gradient(to right,rgb(104, 165, 87),rgb(60, 171, 162),rgb(148, 47, 97));
+    }
+    .navbar {
+        background: linear-gradient(to right,rgb(28, 102, 159),rgb(66, 68, 166),rgb(32, 139, 171));
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .Info-section{
+        padding: 40px 30px;
+        text-align: center;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        display: block;
+    }
+    .Info-section h1{
+        font-size: 30px;
+        margin-bottom: 20px;
+        margin-top: 10px;
+        color: black;
+    }
+    .Info-section p{
+        display: grid;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+        gap: 20px;
+    }
+    .Info-section p{
+        background-color: rgb(172, 109, 165);
+        padding: 20px;
+        align-items: center;
+        border-radius: 10px;
+        box-shadow: 0 3px 20px rgba(35 32 30);
+        transition: 0.5s;
+        margin-bottom: 30px;
+    }
+    .Info-section p:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px red;
+    }
+    .Info-section img{
+        width: 55%;
+        margin-bottom: 30px;
+    }
+    .Info-section img:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px red;
+    }
+    .info-gallery h2{
+        text-align: center;
+        font-size: 30px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+    .info-gallery img{
+        width: 30%;
+        margin-bottom: 30px;
+    }
+    .info-gallery img:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px red;
+    }
+    footer{
+        background: linear-gradient(to right,rgb(132, 97, 122),rgb(44, 119, 51),rgb(144, 179, 18));
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;   
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h3{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 20px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(18, 17, 18);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Granth Book Store since 1999</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <section class="Info-section">
+        <h1>About Us</h1>
+        <img src="https://granth.com/assets/img/gallery/jw-marriot/granth-jw-marriott-1.jpeg" alt="Store">
+        <img src="https://granth.com/assets/img/gallery/staircase/Staircase2.jpg" alt="Store">
+        <p>Welcome to Granth Book Store, where passion for literature meets the pursuit of serenity. Born from a love for books, Granth aims to provide a tranquil haven where book lovers can lose themselves in the joy of discovery. Founded by the visionaries behind Shree Book Centre, Mumbai, Granth is a testament to their profound understanding of the written word.At Granth, we believe that browsing for books is an experience best savoured in person. While online platforms offer convenience, they cannot replicate the tactile sensation of holding a new book in your hands or the thrill of discovering hidden gems on a shelf. Our curated selection reflects our dedication to providing an exceptional reading experience, with each title meticulously chosen to cater to diverse tastes alongside our knowledgeable staff always ready to assist and provide personal recommendations.</p>
+    </section>
+    <section class="info-gallery">
+        <h2>Gallery</h2>
+        <img src="https://www.bizdirectory.co.in/agnis/images/gallery/img-3775-1782473520.jpg" alt="Gallery">
+        <img src="https://www.bizdirectory.co.in/agnis/images/gallery/img-3776-1782473537.jpg" alt="Gallery">
+        <img src="https://www.bizdirectory.co.in/agnis/images/gallery/img-3777-1782473556.jpg" alt="Gallery">
+    </section>
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Store Information</h3>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact details</h3>
+                <ul>
+                   <li>Email : info@granth.com</li>
+                   <li>Phone no : +91 9372941412 </li>
+                   <li>Address : Taj Santacruz, Mumbai</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Social media links</h3>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2022 Granth | All Rights Reserved | Designed & Developed By Digital-art.</p>
+            </div>
+     </footer>
+</body>
+</html>
